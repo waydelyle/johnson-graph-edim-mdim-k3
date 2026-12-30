@@ -2,7 +2,7 @@
   "title": "Exact Edge and Mixed Metric Dimension of Johnson Graphs J(n, 3) for All n >= 7: Resolution of Kratica et al. Hypothesis 1 for k = 3",
   "description": "Constructive proof, finite witness certificates, and standalone verification suite establishing edim(J(n, 3)) = mdim(J(n, 3)) = floor(n(n-1)/4) for all integers n >= 7 and edim(J(6, 3)) = mdim(J(6, 3)) = 8. This settles Hypothesis 1 of Kratica, Cangalovic, Kovacevic-Vujcic, and Milivojevic Danas (AMUC 2026 / arXiv:2407.07851) for k = 3 in the range n >= 2k, and additionally determines the exact closed-form formula matching OEIS A011848 (with new exact numerical values starting at n = 10; n = 6..9 were previously tabulated by Kratica et al.). Includes 34 primary witness certificates (J(6, 3) through J(67, 3)), a Wilson-type truncated transversal design recursive construction covering all n >= 7, an analytic parity exclusion of 7 at n = 6, an explicit evaluation of the Corollary 2.4 hitting-set relaxation at J(10, 3), and a self-contained clean-room verifier.",
   "upload_type": "software",
-  "version": "v1.0.0",
+  "version": "v1.0.1",
   "license": "MIT",
   "creators": [
     {
